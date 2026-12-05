@@ -315,9 +315,7 @@ fun SearchBar(modifier: Modifier = Modifier) {
 
         TextField(
             value = textState,
-            onValueChange = { newText ->
-                textState = newText
-            },
+            onValueChange = { newText -> textState = newText},
             modifier = Modifier.fillMaxWidth(0.8f),
             placeholder = { Text("Type to search...") },
             singleLine = true

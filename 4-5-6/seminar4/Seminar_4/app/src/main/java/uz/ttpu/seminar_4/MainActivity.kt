@@ -52,7 +52,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             Seminar_4Theme {
-                Task_15("Muslima")
+                Task_3()
             }
         }
     }
@@ -83,6 +83,7 @@ fun Task_3(modifier: Modifier = Modifier) {
         modifier = Modifier
             .clickable { onIconClick() }
             .padding(12.dp)
+            .background(color = Color.Yellow)
             .size(24.dp)
     )
 }

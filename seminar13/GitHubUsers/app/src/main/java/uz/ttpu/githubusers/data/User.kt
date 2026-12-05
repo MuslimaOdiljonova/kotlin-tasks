@@ -1,0 +1,11 @@
+package uz.ttpu.githubusers.data
+
+import com.google.gson.annotations.SerializedName
+
+// Keys that are not here (html_url, type, ...) are ignored by Gson.
+data class User(
+    val id: Long,
+    val login: String,
+    @SerializedName("avatar_url")
+    val avatarUrl: String?
+)
